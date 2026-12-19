@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melamine Business Kit — Optional Upgrade</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2344;--navy2:#12305A;--orange:#FF6A00;--orange-d:#E55F00;--off:#F7F8FA;--white:#fff;--ink:#263238;--muted:#5E6B78;--line:#E3E7EE;--green:#18A058}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--off);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:Poppins,Inter,sans-serif;color:var(--navy);line-height:1.15}
+img{max-width:100%;display:block}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:44px 0}
+.center{text-align:center}
+
+/* confirmation */
+.confirm{background:var(--green);color:#fff;text-align:center;padding:11px 14px;font-weight:600;font-size:14.5px}
+.confirm b{font-weight:700}
+.steps{display:flex;justify-content:center;gap:6px;align-items:center;padding:14px 10px 0;font-size:12px;font-weight:600;color:var(--muted);flex-wrap:wrap}
+.steps .s{display:flex;align-items:center;gap:6px}
+.steps .dot{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;background:var(--line);color:var(--muted)}
+.steps .done .dot{background:var(--green);color:#fff}
+.steps .now .dot{background:var(--orange);color:#fff}
+.steps .now{color:var(--navy)}
+.steps .bar{width:18px;height:2px;background:var(--line)}
+
+/* hero */
+.hero{padding:22px 0 36px}
+.intro{text-align:center;font-size:15px;color:var(--muted);margin:14px auto 18px;max-width:440px}
+.eyebrow{display:inline-block;background:#FFE9DA;color:var(--orange-d);font-weight:700;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.hero h1{font-size:29px;font-weight:800;margin:14px 0 12px;letter-spacing:-.01em}
+.hero h1 span{color:var(--orange)}
+.sub{font-size:16.5px;color:var(--ink)}
+.pricehint{text-align:center;margin-top:12px;font-size:14px;color:var(--muted)}
+.pricehint b{color:var(--navy);font-family:Poppins}
+.pricehint a{color:var(--orange-d);font-weight:600}
+
+/* mockup */
+.mock{width:100%;height:auto;margin:20px auto 4px}
+.bub{font-size:6.8px;line-height:1.35;padding:5px 6px;border-radius:7px;max-width:92%}
+.bub.me{background:#DCF8C6;align-self:flex-end}
+.bub.th{background:#fff;align-self:flex-start}
+.mocknote{font-size:11px;color:var(--muted);text-align:center;margin-top:14px}
+
+.namecard{margin:14px 0 2px;text-align:center}
+.namecard .n{font-family:Poppins;font-weight:800;color:var(--navy);font-size:20px}
+.namecard .t{font-weight:700;color:var(--orange);letter-spacing:.14em;font-size:12.5px}
+.quick{list-style:none;margin:12px 0 0;display:grid;gap:8px}
+.quick li{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15.5px}
+.ck{flex:none;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;margin-top:1px}
+
+/* offer box */
+.offer{background:#fff;border:2px solid var(--orange);border-radius:16px;padding:20px 18px;margin-top:22px;box-shadow:0 10px 30px rgba(255,106,0,.12);text-align:center}
+.offer .lbl{font-size:13px;font-weight:600;color:var(--muted)}
+.price{font-family:Poppins;font-weight:800;color:var(--navy);font-size:44px;line-height:1;margin:6px 0 4px}
+.price small{font-size:16px;font-weight:700;color:var(--muted);margin-left:4px}
+.micro{font-size:13px;color:var(--muted);margin-bottom:14px}
+.btn{display:block;width:100%;background:var(--orange);color:#fff;text-decoration:none;font-family:Poppins;font-weight:800;font-size:17px;letter-spacing:.01em;padding:17px 14px;border-radius:12px;border:0;cursor:pointer;box-shadow:0 6px 0 var(--orange-d);text-align:center}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--orange-d)}
+.decline{display:block;margin-top:14px;color:var(--muted);font-size:14px;text-decoration:underline;text-align:center}
+.secure{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--muted);font-weight:500}
+/* Hotmart widget slot */
+.hm-slot{margin-top:4px}
+
+/* bridge */
+.bridge{background:#fff}
+h2{font-size:25px;font-weight:800;margin-bottom:12px}
+.lead{font-size:16.5px}
+.compare{display:grid;gap:12px;margin-top:22px}
+.cbox{border-radius:14px;padding:16px;border:1px solid var(--line);background:var(--off)}
+.cbox.kit{background:var(--navy);border-color:var(--navy);color:#DDE5F2}
+.cbox .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-bottom:8px}
+.cbox .tag.own{background:#E2F5EA;color:var(--green)}
+.cbox .tag.up{background:var(--orange);color:#fff}
+.cbox h3{font-size:18px;margin-bottom:2px}
+.cbox.kit h3{color:#fff}
+.cbox .what{font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--muted);margin-bottom:10px}
+.cbox.kit .what{color:#FFB27A}
+.cbox ul{list-style:none;display:grid;gap:6px;font-size:14.5px}
+.cbox li:before{content:"✓";font-weight:800;margin-right:8px;color:var(--green)}
+.cbox.kit li:before{color:var(--orange)}
+.plus{text-align:center;font-family:Poppins;font-weight:800;font-size:22px;color:var(--orange);line-height:1}
+
+/* mechanism */
+.mech{display:grid;gap:12px;margin-top:20px}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:16px;border:1px solid var(--line)}
+.step .num{flex:none;width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Poppins;font-weight:800;font-size:13px;letter-spacing:.04em}
+.step:nth-child(2) .num{background:var(--orange)}
+.step h3{font-size:17px;margin-bottom:3px}
+.step p{font-size:14.5px;color:var(--muted)}
+
+/* modules */
+.modules{background:#fff}
+.mod{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:18px;background:#fff}
+.mod.star{border:2px solid var(--orange)}
+.mod .prev{background:var(--off);padding:16px;border-bottom:1px solid var(--line)}
+.mod .body{padding:16px 16px 18px}
+.mod .no{font-family:Poppins;font-weight:800;color:var(--orange);font-size:12.5px;letter-spacing:.1em}
+.mod h3{font-size:19px;margin:3px 0 6px}
+.mod .ben{font-weight:600;color:var(--navy);font-size:15px;margin-bottom:6px}
+.mod p{font-size:14.5px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{font-size:12px;font-weight:600;background:var(--off);border:1px solid var(--line);color:var(--navy);padding:4px 9px;border-radius:999px}
+.badge{display:inline-block;background:var(--orange);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:3px 8px;border-radius:6px;margin-left:6px;vertical-align:2px}
+.ex{font-size:11px;color:var(--muted);margin-top:8px;text-align:center;font-style:italic}
+
+.calc{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(11,35,68,.08);font-size:12.5px}
+.calc .top{display:flex;justify-content:space-between;background:#1F7A4D;color:#fff;padding:8px 11px;font-weight:700;font-size:12px}
+.calc table{width:100%;border-collapse:collapse}
+.calc td{padding:7px 11px;border-bottom:1px solid #EDF0F4}
+.calc td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.calc .in td:last-child{background:#FFF6EE;color:var(--orange-d)}
+.calc .tot td{background:#F1F4F9;font-weight:700;color:var(--navy)}
+.calc .res td{background:var(--navy);color:#fff;font-weight:700}
+.calc .res2 td{background:#E2F5EA;color:#0F6B3A;font-weight:700}
+
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.thumbs figure{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 12px rgba(11,35,68,.1)}
+.thumbs figcaption{font-size:10.5px;font-weight:700;color:var(--navy);padding:6px 7px;line-height:1.25}
+.thumbs figcaption small{display:block;font-weight:600;color:var(--orange-d);font-size:9.5px;margin-top:2px}
+
+.plan{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.plan div{background:#fff;border-radius:8px;padding:8px 2px;text-align:center;font-size:10px;font-weight:600;color:var(--muted);border:1px solid var(--line)}
+.plan b{display:block;font-family:Poppins;color:var(--navy);font-size:12.5px}
+.channels{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;justify-content:center}
+.channels span{font-size:11.5px;font-weight:700;padding:5px 9px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--navy)}
+
+.chat{background:#ECE5DD;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.chat .bub{font-size:13px;max-width:88%;padding:8px 10px;border-radius:10px}
+.chat .bub b{color:var(--orange-d);font-weight:600}
+
+.tpls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tpl{aspect-ratio:4/5;border-radius:8px;padding:9px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;font-family:Poppins;box-shadow:0 4px 12px rgba(11,35,68,.15)}
+.tpl .a{font-size:8px;font-weight:700;letter-spacing:.1em;opacity:.85}
+.tpl .b{font-size:12.5px;font-weight:800;line-height:1.1}
+.tpl .c{font-size:8px;font-weight:700;background:#fff;color:var(--navy);border-radius:4px;padding:3px 5px;align-self:flex-start}
+.tpl .ph{flex:1;margin:6px 0;border-radius:5px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 6px,rgba(255,255,255,.06) 6px 12px);display:grid;place-items:center;font-size:7.5px;font-weight:700;opacity:.9}
+.t1{background:var(--navy)}.t2{background:var(--orange)}.t3{background:#263238}
+
+.docs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.doc{background:#fff;border-radius:8px;padding:10px;box-shadow:0 4px 12px rgba(11,35,68,.08);border-top:4px solid var(--navy)}
+.doc:nth-child(2n){border-top-color:var(--orange)}
+.doc b{font-family:Poppins;font-size:11.5px;color:var(--navy);display:block;margin-bottom:6px;line-height:1.2}
+.doc i{display:block;height:5px;border-radius:3px;background:#E8ECF2;margin-bottom:4px}
+.doc i:nth-child(3){width:80%}.doc i:nth-child(4){width:60%}
+
+/* fit */
+.fit{display:grid;gap:12px;margin-top:18px}
+.fitbox{background:#fff;border-radius:14px;padding:16px;border:1px solid var(--line)}
+.fitbox h3{font-size:16px;margin-bottom:8px}
+.fitbox ul{list-style:none;display:grid;gap:7px;font-size:14.5px}
+.fitbox.yes li:before{content:"✓";color:var(--green);font-weight:800;margin-right:8px}
+.fitbox.no li:before{content:"–";color:var(--muted);font-weight:800;margin-right:8px}
+
+/* summary */
+.summary{background:var(--navy);color:#DDE5F2}
+.summary h2{color:#fff}
+.sumlist{list-style:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:6px 14px;margin:18px 0}
+.sumlist li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px}
+.sumlist li:last-child{border-bottom:0}
+.sumlist li span:first-child{color:#fff;font-weight:600}
+.sumlist li span:last-child{color:#FFB27A;font-weight:600;font-size:12.5px;text-align:right;white-space:nowrap}
+.summary .offer{border-color:var(--orange)}
+.summary .decline{color:#AFC0DA}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.facts span{font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.2);padding:5px 10px;border-radius:999px;color:#fff}
+
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:10px}
+summary{font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--orange);font-family:Poppins;font-weight:800;font-size:20px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin-top:8px;font-size:14.5px;color:var(--muted)}
+
+footer{padding:28px 0 40px;text-align:center;font-size:12.5px;color:var(--muted)}
+footer a{color:var(--navy)}
+
+/* sticky cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;justify-content:center;z-index:50;transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .p{font-family:Poppins;font-weight:800;color:var(--navy);font-size:18px;white-space:nowrap}
+.sticky .p small{display:block;font-family:Inter;font-weight:600;font-size:10.5px;color:var(--muted)}
+.sticky .btn{width:auto;flex:1;max-width:330px;font-size:15px;padding:13px 10px;box-shadow:0 4px 0 var(--orange-d)}
+
+@media (min-width:700px){
+  .hero h1{font-size:36px}
+  h2{font-size:29px}
+  .compare{grid-template-columns:1fr auto 1fr;align-items:stretch}
+  .plus{align-self:center}
+  .fit{grid-template-columns:1fr 1fr}
+  .wrap{max-width:640px}
+}
+</style>
+</head>
+<body>
+
+<!-- 1. CONFIRMATION (show only when payment is confirmed; see README) -->
+<div class="confirm">✓ <b>Your Melamine Furniture Plans purchase is confirmed!</b> Your access details are on the way to your email.</div>
+<div class="steps" aria-label="Order progress">
+  <div class="s done"><span class="dot">✓</span>Purchase</div><span class="bar"></span>
+  <div class="s now"><span class="dot">2</span>Optional upgrade</div><span class="bar"></span>
+  <div class="s"><span class="dot">3</span>Access</div>
+</div>
+
+<!-- 2. HERO -->
+<header class="hero">
+  <div class="wrap">
+    <p class="intro">Before you go, discover an optional upgrade designed for furniture makers who want to start selling what they build.</p>
+    <div class="center"><span class="eyebrow">Optional upgrade · For furniture makers</span></div>
+    <h1 class="center">You Have the Furniture Plans. <span>Now Learn How to Sell What You Build.</span></h1>
+    <p class="sub center">Discover what to build, how much to charge, where to find potential customers, and how to turn your furniture-making skills into a more organized business.</p>
+    <p class="pricehint">Optional add-on · <b>$19.90</b> one-time · <a href="#offer">See the offer ↓</a></p>
+
+    <img class="mock" src="img/business-kit.webp" width="1536" height="1024" fetchpriority="high"
+         alt="Melamine Business Kit with pricing calculator, furniture catalog, marketing templates, sales scripts, customer playbook and quote forms">
+    <p class="mocknote">Calculator figures are an illustrative example. You enter your own local costs.</p>
+
+    <div class="namecard">
+      <div class="n">MELAMINE BUSINESS KIT</div>
+      <div class="t">BUILD. PRICE. SELL.</div>
+    </div>
+    <ul class="quick">
+      <li><span class="ck">✓</span>30 furniture products from your library, selected for selling</li>
+      <li><span class="ck">✓</span>Pricing &amp; Profit Calculator (Excel + Google Sheets)</li>
+      <li><span class="ck">✓</span>Customer playbook, 25 sales scripts, 10 editable templates and business documents</li>
+    </ul>
+
+    <div class="offer" id="offer">
+      <div class="lbl">Add it to your order today</div>
+      <div class="price">$19.90<small>USD</small></div>
+      <div class="micro">One-time additional payment. No subscription.</div>
+      <!-- HOTMART SALES FUNNEL WIDGET: paste the official widget code here (Tools › Sales Funnel › Upsell step › </>).
+           Configure the accept button text in Hotmart as: YES! ADD THE BUSINESS KIT — $19.90
+           and the decline text as: No thanks, continue without the Business Kit.
+           Then delete the two preview elements below (.btn and .decline). -->
+      <div class="hm-slot">
+        <a class="btn" href="#offer">YES! ADD THE BUSINESS KIT — $19.90</a>
+        <a class="decline" href="#">No thanks, continue without the Business Kit.</a>
+      </div>
+      <div class="secure"><span>🔒 Secure payment by Hotmart</span><span>📩 Digital delivery</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- 3. BRIDGE -->
+<section class="bridge">
+  <div class="wrap">
+    <h2 class="center">You Know What to Build. Now Let's Talk Business.</h2>
+    <p class="lead">Your plans show you how to build a kitchen cabinet, a wardrobe or a TV unit. But when someone asks <b>"How much for this?"</b>, the plans can't answer for you.</p>
+    <p class="lead" style="margin-top:10px">That's the moment many furniture makers guess. They forget a cost, charge less than the job is worth, or don't know what to say next. The Business Kit gives you a simple process for that side of the work.</p>
+    <div class="compare">
+      <div class="cbox">
+        <span class="tag own">✓ Already yours</span>
+        <h3>Melamine Furniture Plans</h3>
+        <div class="what">WHAT TO BUILD</div>
+        <ul><li>Furniture designs</li><li>Dimensions</li><li>Cut lists</li><li>Construction references</li></ul>
+      </div>
+      <div class="plus">+</div>
+      <div class="cbox kit">
+        <span class="tag up">Optional upgrade</span>
+        <h3>Melamine Business Kit</h3>
+        <div class="what">HOW TO PRICE, PROMOTE AND SELL IT</div>
+        <ul><li>What to offer</li><li>Pricing &amp; profit</li><li>Finding potential customers</li><li>What to say to customers</li><li>Marketing posts</li><li>Order organization</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MECHANISM -->
+<section>
+  <div class="wrap">
+    <h2 class="center">A Simple 3-Step Process</h2>
+    <div class="mech">
+      <div class="step"><div class="num">BUILD</div><div><h3>Choose what to offer</h3><p>Start with 30 furniture products selected from your library because they are compact, practical and easy to customize.</p></div></div>
+      <div class="step"><div class="num">PRICE</div><div><h3>Know your numbers</h3><p>Enter your real local costs and see your minimum price, suggested price and estimated profit before you say yes to an order.</p></div></div>
+      <div class="step"><div class="num">SELL</div><div><h3>Promote and close</h3><p>Use the playbook, ready-made messages and editable templates to show your work and talk to customers with more confidence.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. DEMONSTRATION -->
+<section class="modules">
+  <div class="wrap">
+    <h2 class="center">Everything Inside Your Melamine Business Kit</h2>
+    <p class="center lead">Six practical resources, in English, ready to use.</p>
+
+    <div class="mod star">
+      <div class="prev">
+        <div class="calc">
+          <div class="top"><span>Pricing &amp; Profit Calculator</span><span>Currency: USD ▾</span></div>
+          <table>
+            <tr class="in"><td>Melamine sheets (1.5 sheets)</td><td>68.00</td></tr>
+            <tr class="in"><td>Edge banding</td><td>9.00</td></tr>
+            <tr class="in"><td>Hinges, slides, handles</td><td>18.00</td></tr>
+            <tr class="in"><td>Labor (6 h × 8.00/h)</td><td>48.00</td></tr>
+            <tr class="in"><td>Delivery</td><td>10.00</td></tr>
+            <tr class="tot"><td>Total cost</td><td>153.00</td></tr>
+            <tr class="res"><td>Suggested price · 30% margin</td><td>218.57</td></tr>
+            <tr class="res2"><td>Estimated profit per piece</td><td>65.57</td></tr>
+          </table>
+        </div>
+        <p class="ex">Illustrative example only. Use your own local costs and currency.</p>
+      </div>
+      <div class="body">
+        <div class="no">MODULE 01 <span class="badge">MOST USEFUL</span></div>
+        <h3>Pricing &amp; Profit Calculator</h3>
+        <p class="ben">Know your costs, calculate your selling price and estimate your profit before accepting a furniture order.</p>
+        <p>Add sheets, edge banding, hardware, labor, delivery and other costs. The calculator shows your total cost, minimum price, suggested price, margin and estimated profit per piece and per order.</p>
+        <div class="chips"><span>Excel + Google Sheets</span><span>ZAR · PHP · NGN · USD + others</span><span>Inches or mm</span><span>Margin &amp; markup explained</span></div>
+      </div>
+    </div>
+
+    <div class="mod">
+      <div class="prev">
+        <div class="thumbs">
+          <figure><img src="img/page5.jpg" alt="Shoe cabinet project page" loading="lazy"><figcaption>Shoe Cabinet<small>Ad idea included</small></figcaption></figure>
+          <figure><img src="img/page3.jpg" alt="Office desk project page" loading="lazy"><figcaption>Office Desk<small>Ad idea included</small></figcaption></figure>
+          <figure><img src="img/page8.jpg" alt="TV wall unit project page" loading="lazy"><figcaption>TV Unit<small>Ad idea included</small></figcaption></figure>
+        </div>
+      </div>
+      <div class="body">
+        <div class="no">MODULE 02</div>
+        <h3>30 Furniture Products to Build &amp; Sell</h3>
+        <p class="ben">Discover furniture designs you can consider offering to potential customers.</p>
+        <p>A commercial catalog of 30 real projects from your library, each with a reference to the original plan, difficulty level, finishing and customization options, cost and price fields, and one ad suggestion.</p>
+      </div>
+    </div>
+
+    <div class="mod">
+      <div class="prev">
+        <div class="plan"><div><b>D1</b>Offer</div><div><b>D2</b>Photos</div><div><b>D3</b>Post</div><div><b>D4</b>Groups</div><div><b>D5</b>Reply</div><div><b>D6</b>Quote</div><div><b>D7</b>Follow up</div></div>
+        <div class="channels"><span>Facebook Marketplace</span><span>WhatsApp</span><span>Local groups</span><span>Referrals</span></div>
+      </div>
+      <div class="body">
+        <div class="no">MODULE 03</div>
+        <h3>First Customers Playbook</h3>
+        <p class="ben">Discover practical ways to find potential customers and promote your furniture locally.</p>
+        <p>Choose a first offer, build a simple showcase, post on Facebook Marketplace, local groups and WhatsApp, qualify people who ask, send quotes and ask for referrals. Includes a 7-day action plan.</p>
+      </div>
+    </div>
+
+    <div class="mod">
+      <div class="prev">
+        <div class="chat">
+          <div class="bub th">How much is the wardrobe?</div>
+          <div class="bub me">Hi <b>[Customer Name]</b>! Thanks for asking about the <b>[Furniture Type]</b>. To give you an accurate price, could you send me the width, height and depth you need?</div>
+          <div class="bub me">Here's your quote: <b>[Price]</b>, ready by <b>[Delivery Date]</b>. Want me to reserve your spot?</div>
+        </div>
+      </div>
+      <div class="body">
+        <div class="no">MODULE 04</div>
+        <h3>Ready-to-Use Sales Scripts</h3>
+        <p class="ben">Know what to say when customers ask for prices, request quotes or need more information.</p>
+        <p>25 short messages to copy and adapt: first contact, sending a quote, respectful follow-ups, price and timing objections, order confirmation, after-sale and referrals.</p>
+      </div>
+    </div>
+
+    <div class="mod">
+      <div class="prev">
+        <div class="tpls">
+          <div class="tpl t1"><span class="a">CUSTOM FURNITURE</span><span class="ph">YOUR PHOTO</span><span class="b">Made to your size</span><span class="c">Ask for a quote</span></div>
+          <div class="tpl t2"><span class="a">NEW IN STOCK</span><span class="ph">YOUR PHOTO</span><span class="b">Shoe cabinets &amp; desks</span><span class="c">Message me</span></div>
+          <div class="tpl t3"><span class="a">CHOOSE YOUR FINISH</span><span class="ph">YOUR PHOTO</span><span class="b">White, oak or grey</span><span class="c">Order now</span></div>
+        </div>
+      </div>
+      <div class="body">
+        <div class="no">MODULE 05</div>
+        <h3>10 Editable Marketing Templates</h3>
+        <p class="ben">Create professional-looking promotional posts without designing everything from scratch.</p>
+        <p>10 Canva templates: furniture showcases, quote calls, customization posts, finish comparison, local service and before/after with space for your real photos, logo and contact.</p>
+      </div>
+    </div>
+
+    <div class="mod">
+      <div class="prev">
+        <div class="docs">
+          <div class="doc"><b>Order Confirmation</b><i></i><i></i><i></i></div>
+          <div class="doc"><b>Payment Terms</b><i></i><i></i><i></i></div>
+          <div class="doc"><b>Delivery Checklist</b><i></i><i></i><i></i></div>
+          <div class="doc"><b>Simple Warranty</b><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="body">
+        <div class="no">MODULE 06</div>
+        <h3>Professional Business Documents</h3>
+        <p class="ben">Keep your furniture orders, payments and customer agreements organized.</p>
+        <p>Editable templates for order confirmation, payment terms, delivery and acceptance checklist, and a simple warranty. Adapt them to your local rules and your real service conditions.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:26px"><a class="btn" href="#offer">YES! ADD THE BUSINESS KIT — $19.90</a></div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section>
+  <div class="wrap">
+    <h2 class="center">Is the Business Kit Right for You?</h2>
+    <div class="fit">
+      <div class="fitbox yes"><h3>It's for you if…</h3><ul>
+        <li>You want to sell some of the furniture you build</li>
+        <li>You're not sure how much to charge</li>
+        <li>You want to look more professional to customers</li>
+        <li>You'd rather follow a simple process than figure it all out alone</li>
+      </ul></div>
+      <div class="fitbox no"><h3>You can skip it if…</h3><ul>
+        <li>You only build furniture for your own home</li>
+        <li>You already have a pricing and sales system that works</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SUMMARY + CTA -->
+<section class="summary">
+  <div class="wrap">
+    <h2 class="center">Your Complete Furniture Business Kit</h2>
+    <ul class="sumlist">
+      <li><span>Pricing &amp; Profit Calculator</span><span>Excel + Sheets</span></li>
+      <li><span>30 Furniture Products to Build &amp; Sell</span><span>PDF</span></li>
+      <li><span>First Customers Playbook</span><span>PDF</span></li>
+      <li><span>Ready-to-Use Sales Scripts</span><span>25 messages</span></li>
+      <li><span>Editable Marketing Templates</span><span>10 Canva</span></li>
+      <li><span>Professional Business Documents</span><span>Editable</span></li>
+    </ul>
+    <div class="facts"><span>Digital format</span><span>Editable tools</span><span>One-time payment</span><span>No subscription</span></div>
+    <div class="offer">
+      <div class="lbl">Complete kit</div>
+      <div class="price">$19.90<small>USD</small></div>
+      <div class="micro">One-time additional payment. No subscription.</div>
+      <a class="btn" href="#offer">YES! ADD TO MY ORDER</a>
+      <a class="decline" href="#offer">No thanks, continue without the Business Kit.</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <h2 class="center">Questions</h2>
+    <details><summary>Is this another collection of furniture plans?</summary><p>No. It complements your plans with pricing, marketing, sales and business organization resources.</p></details>
+    <details><summary>Is this suitable for beginners?</summary><p>Yes. The materials are designed to help furniture makers organize the commercial side of their work, including those just getting started.</p></details>
+    <details><summary>Is this a subscription?</summary><p>No. It is a one-time purchase.</p></details>
+    <details><summary>Do I need this to access my furniture plans?</summary><p>No. It is optional. Your Melamine Furniture Plans purchase is already complete.</p></details>
+    <details><summary>Does the calculator work with my currency?</summary><p>Yes. You choose your currency (ZAR, PHP, NGN, USD and others) and enter your own local costs. There is no automatic exchange rate.</p></details>
+    <details><summary>Will this guarantee customers or profit?</summary><p>No. Results depend on your skills, costs, local market and how you apply the materials.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Support: <a href="mailto:onlinesupp.on@gmail.com">onlinesupp.on@gmail.com</a><br>Payments processed securely by Hotmart.</div>
+</footer>
+
+<div class="sticky" id="sticky"><div class="p">$19.90<small>One-time payment</small></div><a class="btn" href="#offer">YES! ADD THE KIT</a></div>
+
+<script>
+(function(){
+  var s=document.getElementById('sticky'),o=document.getElementById('offer');
+  if(!('IntersectionObserver' in window))return;
+  var past=false;
+  new IntersectionObserver(function(e){
+    var r=e[0];past=!r.isIntersecting&&r.boundingClientRect.top<0;
+    s.classList.toggle('show',past);
+  }).observe(o);
+})();
+</script>
+</body>
+</html>
