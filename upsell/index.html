@@ -159,7 +159,7 @@ h2{font-size:25px;font-weight:800;margin-bottom:12px}
 .sumlist li span:first-child{color:#fff;font-weight:600}
 .sumlist li span:last-child{color:#FFB27A;font-weight:600;font-size:12.5px;text-align:right;white-space:nowrap}
 .summary .offer{border-color:var(--orange)}
-.summary .decline{color:#AFC0DA}
+.summary .decline{color:#465567;padding:10px 0}
 .facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}
 .facts span{font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.2);padding:5px 10px;border-radius:999px;color:#fff}
 
@@ -187,9 +187,9 @@ footer a{color:var(--navy)}
 .hero .sub{max-width:33ch;margin-inline:auto;text-wrap:balance;font-size:clamp(14px,4.45vw,17px)}
 .jump{text-align:center;margin:22px auto 0}
 #offer{scroll-margin-top:9vh}
-.hm-slot button{border:0;width:100%}
+.hm-slot a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 .hm-slot .decline{background:transparent}
-</style>
+#hotmart-sales-funnel{width:100%;max-width:100%;margin:16px auto 0}#hotmart-sales-funnel iframe{max-width:100%}#kit-unavailable a{color:#145483;text-decoration:underline}</style>
 </head>
 <body>
 
@@ -410,13 +410,23 @@ footer a{color:var(--navy)}
       <div class="lbl">Complete kit</div>
       <div class="price">$19.90<small>USD</small></div>
       <div class="micro">One-time additional payment. No subscription.</div>
-      <!-- HOTMART SALES FUNNEL WIDGET: paste the official widget code here (Tools › Sales Funnel › Upsell step › </>).
-           Configure the accept button text in Hotmart as: YES! ADD THE BUSINESS KIT — $19.90
-           and the decline text as: No thanks, continue without the Business Kit.
-           Then delete the two preview elements below (.btn and .decline). -->
       <div class="hm-slot">
-        <button type="button" class="btn" disabled>YES! ADD TO MY ORDER</button>
-        <button type="button" class="decline" disabled>No thanks, continue without the Business Kit.</button>
+<!-- HOTMART - Sales Funnel Widget -->
+<div id="hotmart-sales-funnel"></div>
+<p id="kit-unavailable" hidden>The offer couldn't load. <a href="https://melamineplans.vercel.app/access/">Access my purchase</a></p>
+<noscript><a href="https://melamineplans.vercel.app/access/">Access my purchase</a></noscript>
+<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+<script>
+(() => {
+  const notice = document.getElementById('kit-unavailable');
+  const failed = () => {notice.hidden = false};
+  try {
+    const mounted = checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+    Promise.resolve(mounted).catch(failed);
+  } catch (error) {failed()}
+})();
+</script>
+<!-- HOTMART - Sales Funnel Widget -->
       </div>
       <div class="secure"><span>🔒 Secure payment by Hotmart</span><span>📩 Digital delivery</span></div>
     </div>
