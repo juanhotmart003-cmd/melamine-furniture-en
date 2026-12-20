@@ -31,10 +31,12 @@ li:before{position:absolute;left:0;content:"✓";color:#11854c;font-weight:800}
 del{color:#657384;font-size:18px}
 strong{font:800 39px/1.25 Poppins,Arial,sans-serif}
 small{display:block;color:#526174;margin:3px 0 18px}
-button{width:100%;font:700 16px/1.4 Inter,Arial,sans-serif;border:0;color:white;background:#cd4900;padding:15px 10px;border-radius:10px}
-button+button{background:white;color:#526174;font-size:14px;font-weight:500;text-decoration:underline;padding:16px 0 0}
+.cta{display:block;text-decoration:none;width:100%;font:700 16px/1.4 Inter,Arial,sans-serif;border:0;color:white;background:#cd4900;padding:15px 10px;border-radius:10px}
+.cta.decline{background:white;color:#526174;font-size:14px;font-weight:500;text-decoration:underline;padding:16px 0 0}
 footer{padding:12px 12px 28px}
-a{color:inherit}
+footer a{color:inherit}
+.cta:focus-visible{outline:3px solid #0b2344;outline-offset:3px}
+.access{max-width:400px;margin:24px auto}
 @media(max-width:800px){main{max-width:540px;padding-inline:15px}.layout{grid-template-columns:1fr;gap:18px;margin-top:20px}figure{max-width:380px;margin:auto}section{padding:18px 14px}figcaption{margin-top:5px;font-size:11px}.top{font-size:clamp(12px,3.8vw,16px);gap:9px;padding:11px 7px}.top span{font-size:12px;margin-top:3px}#clock{min-width:75px;font-size:21px;padding:6px}}
 .reward h1{font-size:clamp(31px,5vw,58px);line-height:1.12;letter-spacing:-.04em;margin-bottom:16px}
 .reward .win{color:#087548;font-size:1.08em;margin-bottom:5px;letter-spacing:-.045em}
@@ -42,7 +44,7 @@ a{color:inherit}
 .reward p{max-width:680px;margin:auto;font-size:clamp(17px,2.1vw,22px);line-height:1.42}
 .reward b{color:#0b2344}
 @media(max-width:800px){.reward h1{font-size:clamp(26px,8vw,40px)}.reward .win{font-size:1.1em}.reward .discount{display:table;margin:3px auto 0;font-size:1.38em}.reward p{max-width:34ch}}
-</style></head>
+#hotmart-sales-funnel{width:100%;max-width:100%;margin:16px auto 0}#hotmart-sales-funnel iframe{max-width:100%}#kit-unavailable a{color:#145483;text-decoration:underline}</style></head>
 <body>
 <div class="top"><div>LAST CHANCE TO SAVE $5<span>This offer disappears in</span></div><time id="clock" role="timer" aria-label="Time remaining">05:00</time></div>
 <main>
@@ -64,10 +66,23 @@ a{color:inherit}
 </ul>
 <div class="price"><del>$19.90</del><strong>$14.90</strong> USD</div>
 <small>Optional one-time payment. No subscription.</small>
-<!-- HOTMART SALES FUNNEL WIDGET: replace the entire preview div below with the official downsell widget. -->
-<div id="preview">
-<button disabled>Yes, add the kit for $14.90</button>
-<button disabled>No thanks, just my furniture plans</button>
+<div id="actions">
+<!-- HOTMART - Sales Funnel Widget -->
+<div id="hotmart-sales-funnel"></div>
+<p id="kit-unavailable" hidden>The offer couldn't load. <a href="https://melamineplans.vercel.app/access/">Access my purchase</a></p>
+<noscript><a href="https://melamineplans.vercel.app/access/">Access my purchase</a></noscript>
+<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+<script>
+(() => {
+  const notice = document.getElementById('kit-unavailable');
+  const failed = () => {notice.hidden = false};
+  try {
+    const mounted = checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')
+    Promise.resolve(mounted).catch(failed);
+  } catch (error) {failed()}
+})();
+</script>
+<!-- HOTMART - Sales Funnel Widget -->
 </div>
 </section></div></main>
 <footer>Questions? <a href="mailto:onlinesupp.on@gmail.com">onlinesupp.on@gmail.com</a></footer>
@@ -90,7 +105,7 @@ a{color:inherit}
      closed=true;
      clearInterval(interval);
      bar.textContent='THIS OFFER HAS ENDED';
-     document.querySelector('main').innerHTML='<h1>The $5 discount has expired.</h1><p>Your original furniture plans are still yours. Check your email for access details.</p>';
+     document.querySelector('main').innerHTML='<h1>The $5 discount has expired.</h1><p>Your original furniture plans are still yours. </p><a class="cta access" href="https://melamineplans.vercel.app/access/">Access My Plans</a>';
      return;
    }
    clock.textContent=[Math.floor(left/60),left%60].map(n=>String(n).padStart(2,'0')).join(':');
